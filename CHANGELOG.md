@@ -1,5 +1,13 @@
 # Changelog
 
+## [17.3.1-SLFork](https://github.com/Slider0007/AI-on-the-edge-device/compare/v17.3.0-SLFork...v17.3.1-SLFork) (2025-10-29)
+
+
+### Bug Fixes
+
+* **camera:** Disable unsupported camera models to save resources ([#301](https://github.com/Slider0007/AI-on-the-edge-device/issues/301)) ([7850cea](https://github.com/Slider0007/AI-on-the-edge-device/commit/7850ceae117bced6ec4c04ad6373753e6bb0c9fb))
+* **mqtt:** Use fixed keepalive interval + improve device availability detection ([#307](https://github.com/Slider0007/AI-on-the-edge-device/issues/307)) ([7945ea1](https://github.com/Slider0007/AI-on-the-edge-device/commit/7945ea1905155fcf0f8a963e7c529d66e327397a))
+
 ## [17.3.0-SLFork](https://github.com/Slider0007/AI-on-the-edge-device/compare/v17.2.0-SLFork...v17.3.0-SLFork) (2025-10-01)
 
 ### 💡 Installation / Migration Notes
